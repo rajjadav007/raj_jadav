@@ -36,7 +36,7 @@ export function AchievementsSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="05 // RECOGNITION"
+            eyebrow="05 · RECOGNITION"
             title="ACHIEVEMENTS & MILESTONES"
             subtitle="Competitive hackathon results, demonstrated prototype deployments, and applied engineering milestones."
             className="mb-10"
@@ -64,7 +64,7 @@ export function AchievementsSection() {
                     COMPETITIVE HACKATHONS
                   </EditorialLabel>
                   <span className="font-mono text-[10px] text-muted-foreground uppercase">
-                    {'//'} VERIFIED PODIUMS
+                    · VERIFIED PODIUMS
                   </span>
                 </div>
 
@@ -122,7 +122,7 @@ export function AchievementsSection() {
                         <Trophy className="h-4 w-4" />
                       </motion.div>
                       <span className="font-mono text-xs font-bold text-muted-foreground uppercase tracking-wider">
-                        0{idx + 1} {'//'} {hackathon.category}
+                        0{idx + 1} · {hackathon.category}
                       </span>
                     </div>
 

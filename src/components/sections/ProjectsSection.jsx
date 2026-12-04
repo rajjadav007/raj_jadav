@@ -27,7 +27,7 @@ export function ProjectsSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="03 // FEATURED WORK"
+            eyebrow="03 · FEATURED WORK"
             title="FEATURED PROJECTS"
             subtitle="Selected machine learning and AI applications engineered with dedicated case studies."
             className="mb-12"
@@ -54,7 +54,7 @@ export function ProjectsSection() {
                   {/* Project Header Bar */}
                   <div className="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-border/60">
                     <span className="font-mono text-xs font-bold text-accent">
-                      0{index + 1} {'//'}
+                      0{index + 1}
                     </span>
                     <EditorialLabel variant="muted" size="sm">
                       {project.category}
@@ -81,6 +81,20 @@ export function ProjectsSection() {
                   <p className="text-sm text-muted-foreground mt-3 leading-relaxed">
                     {project.shortDescription}
                   </p>
+
+                  {/* Key Highlights */}
+                  {project.highlights && project.highlights.length > 0 && (
+                    <ul className="mt-4 space-y-1.5 border-l-2 border-accent/40 pl-3">
+                      {project.highlights.map((item) => (
+                        <li
+                          key={item}
+                          className="text-xs text-muted-foreground/90 leading-relaxed"
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
 
                   {/* Tag Pills */}
                   <div className="flex flex-wrap gap-1.5 mt-5">

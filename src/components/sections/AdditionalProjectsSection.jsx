@@ -23,7 +23,7 @@ export function AdditionalProjectsSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="03B // APPLIED SHOWCASES"
+            eyebrow="03B · APPLIED SHOWCASES"
             title="ADDITIONAL PROJECTS"
             subtitle="Focused engineering explorations and machine learning prototypes."
             className="mb-12"
@@ -50,7 +50,7 @@ export function AdditionalProjectsSection() {
                   {/* Header Metadata */}
                   <div className="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-border/60">
                     <span className="font-mono text-xs font-bold text-accent">
-                      0{index + 1} {'//'}
+                      0{index + 1}
                     </span>
                     {project.category && (
                       <EditorialLabel variant="muted" size="sm">

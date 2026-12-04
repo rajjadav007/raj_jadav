@@ -66,10 +66,10 @@ export function HeroSection() {
           {/* Status Kicker */}
           <motion.div variants={childFadeUp} className="flex flex-wrap items-center gap-3">
             <EditorialLabel variant="accent" size="md" indicator="dot" pulse={true}>
-              AI ENGINEER // DATA SCIENCE
+              AI ENGINEER · DATA SCIENCE
             </EditorialLabel>
             <span className="hidden sm:inline text-xs font-mono text-muted-foreground/60">
-              {'//'} REVA UNIVERSITY (MSC DS)
+              REVA UNIVERSITY (MSC DS)
             </span>
           </motion.div>
 
@@ -182,7 +182,7 @@ export function HeroSection() {
               <Sparkles className="h-4 w-4 text-accent flex-shrink-0 mt-0.5" />
               <div>
                 <span className="font-semibold text-foreground block uppercase">Academic Track</span>
-                <span className="text-muted-foreground text-[11px]">MSc Data Science (REVA) // BCA (Atmiya)</span>
+                <span className="text-muted-foreground text-[11px]">MSc Data Science (REVA) · BCA (Atmiya)</span>
               </div>
             </motion.div>
 
@@ -194,7 +194,7 @@ export function HeroSection() {
               <Brain className="h-4 w-4 text-accent flex-shrink-0 mt-0.5" />
               <div>
                 <span className="font-semibold text-foreground block uppercase">Engineering Mindset</span>
-                <span className="text-muted-foreground text-[11px]">Empirical Rigor // Production Delivery</span>
+                <span className="text-muted-foreground text-[11px]">Empirical Rigor · Production Delivery</span>
               </div>
             </motion.div>
           </motion.div>

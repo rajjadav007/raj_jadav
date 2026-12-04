@@ -30,7 +30,7 @@ export function ExperienceSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="04 // TRACK RECORD"
+            eyebrow="04 · TRACK RECORD"
             title="EXPERIENCE & HACKATHONS"
             subtitle="Technical prototyping sprints, competitive hackathons, and collaborative system development."
             className="mb-12"

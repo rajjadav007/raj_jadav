@@ -31,7 +31,7 @@ export function ExploringSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="07 // CONTINUOUS LEARNING"
+            eyebrow="07 · CONTINUOUS LEARNING"
             title="CURRENTLY EXPLORING"
             subtitle="Active research directions, emerging AI paradigms, and technical frontiers."
             className="mb-12"
@@ -70,7 +70,7 @@ export function ExploringSection() {
                   </div>
 
                   <span className="font-mono text-[10px] text-muted-foreground uppercase tracking-widest block mb-1">
-                    0{index + 1} {'//'} {topic.category}
+                    0{index + 1} · {topic.category}
                   </span>
 
                   <h3 className="text-sm font-mono font-bold uppercase tracking-wider text-foreground mb-3">

@@ -30,7 +30,7 @@ export function SkillsSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="02 // CAPABILITIES"
+            eyebrow="02 · CAPABILITIES"
             title="TECHNICAL SKILLS"
             subtitle="Categorized taxonomy of verified artificial intelligence, machine learning, and engineering competencies."
             className="mb-12"
@@ -61,7 +61,7 @@ export function SkillsSection() {
                         {categoryIcons[category.id] || <Brain className="h-3.5 w-3.5 text-accent" />}
                       </div>
                       <span className="font-mono text-[10px] text-muted-foreground uppercase tracking-widest">
-                        0{index + 1} {'//'}
+                        0{index + 1}
                       </span>
                     </div>
                     <span className="font-mono text-[10px] text-muted-foreground font-semibold px-2 py-0.5 rounded bg-secondary/80 border border-border/50">

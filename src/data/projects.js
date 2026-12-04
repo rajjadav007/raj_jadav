@@ -9,8 +9,14 @@ export const featuredProjectsData = [
     route: "/projects/signova-ai",
     title: "Signova AI",
     category: "Computer Vision & AI",
-    shortDescription: "An AI-powered system designed for assistive vision and gesture interpretation.",
-    tags: ["Computer Vision", "Deep Learning", "Python", "AI System"],
+    shortDescription:
+      "Real-time assistive computer vision system that translates sign language gestures into text and speech using only a standard RGB webcam—eliminating expensive sensor gloves or depth cameras. Extracts 21 3D hand landmarks per frame via Google MediaPipe, normalizes wrist-relative geometry for distance invariance, and classifies gestures in under 45ms on CPU with a PyTorch sequence model.",
+    highlights: [
+      "21 3D skeletal landmarks tracked at 24–30 FPS on consumer webcams",
+      "Wrist-relative coordinate scaling for lighting and distance invariance",
+      "Sub-45ms local CPU inference with temporal window debouncing",
+    ],
+    tags: ["Computer Vision", "MediaPipe", "PyTorch", "OpenCV", "Python"],
     featured: true,
   },
   {
@@ -19,8 +25,14 @@ export const featuredProjectsData = [
     route: "/projects/voice-transcript-rating",
     title: "Voice Transcript Content Rating System",
     category: "Natural Language Processing",
-    shortDescription: "Automated analysis and rating engine for voice transcription content.",
-    tags: ["NLP", "Speech-to-Text", "Content Analysis", "Machine Learning"],
+    shortDescription:
+      "End-to-end audio intelligence and compliance auditing engine built to replace slow manual call reviews and brittle keyword matching. Ingests multi-format audio through OpenAI Whisper for timestamped transcription, then runs three parallel Transformer heads—sentiment, toxicity, and script compliance—to produce an interpretable 0–100 quality score with second-accurate audit logs.",
+    highlights: [
+      "OpenAI Whisper ASR with word- and sentence-level timestamps",
+      "3 parallel NLP evaluation heads: sentiment, toxicity, and compliance",
+      "Weighted 0–100 quality scorecard with structured JSON audit logs",
+    ],
+    tags: ["NLP", "Whisper ASR", "Transformers", "Sentiment Analysis", "Python"],
     featured: true,
   },
 ]

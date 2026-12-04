@@ -24,7 +24,7 @@ export function EducationSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="06 // ACADEMIC BACKGROUND"
+            eyebrow="06 · ACADEMIC BACKGROUND"
             title="EDUCATION"
             subtitle="Formal academic credentials in Data Science, Machine Learning, and Computer Applications."
             className="mb-12"
@@ -60,7 +60,7 @@ export function EducationSection() {
                       </motion.div>
                       <div>
                         <span className="font-mono text-xs font-bold text-accent">
-                          0{index + 1} {'//'} {edu.period.toUpperCase()}
+                          0{index + 1} · {edu.period.toUpperCase()}
                         </span>
                         <h4 className="text-sm font-mono uppercase text-muted-foreground">
                           {edu.institution}

@@ -29,7 +29,7 @@ export function ContactSection() {
           transition={{ duration: 0.5, ease: editorialEase }}
         >
           <SectionHeading
-            eyebrow="08 // GET IN TOUCH"
+            eyebrow="08 · GET IN TOUCH"
             title="CONTACT & COLLABORATION"
             subtitle="Interested in discussing AI engineering roles, internships, or technical collaborations? Connect directly."
             className="mb-12"

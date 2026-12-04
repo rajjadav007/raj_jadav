@@ -39,7 +39,7 @@ export function Footer() {
                 {personalData.name}
               </span>
               <span className="font-mono text-[10px] text-muted-foreground uppercase">
-                {'//'} {personalData.title}
+                · {personalData.title}
               </span>
             </div>
             <p className="text-xs text-muted-foreground leading-relaxed">
@@ -82,7 +82,7 @@ export function Footer() {
           <div className="font-mono text-[11px] text-muted-foreground/60 flex flex-col md:items-end gap-1">
             <span>© {currentYear} {personalData.name}. All rights reserved.</span>
             <span className="text-[10px] tracking-wider text-muted-foreground/40">
-              BUILT WITH REACT 18 {'//'} TAILWIND CSS {'//'} MOTION
+              BUILT WITH REACT 18 · TAILWIND CSS · MOTION
             </span>
           </div>
         </div>

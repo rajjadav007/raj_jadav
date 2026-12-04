@@ -279,7 +279,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="02 // PROBLEM SPACE"
+                eyebrow="02 · PROBLEM SPACE"
                 title="The Core Challenge"
                 subtitle={problem.overview}
               />
@@ -343,7 +343,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="03 // OBJECTIVES"
+                eyebrow="03 · OBJECTIVES"
                 title="System Objectives & Engineering Goals"
                 subtitle="Core technical targets established prior to implementation to ensure robust, real-time performance."
               />
@@ -392,7 +392,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="04 // SOLUTION ARCHITECTURE"
+                eyebrow="04 · SOLUTION ARCHITECTURE"
                 title="Architectural Concept & Strategy"
                 subtitle={solution.concept}
               />
@@ -434,7 +434,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="05 // SYSTEM DATA FLOW"
+                eyebrow="05 · SYSTEM DATA FLOW"
                 title="End-to-End Pipeline Architecture"
                 subtitle="Granular data transformations and module communication from raw ingestion to model inference."
               />
@@ -457,7 +457,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="06 // STACK TAXONOMY"
+                eyebrow="06 · STACK TAXONOMY"
                 title="Technology Stack & Tooling"
                 subtitle="Frameworks, mathematical engines, and runtimes used across every layer of the architecture."
               />
@@ -480,7 +480,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="07 // IMPLEMENTATION METHODOLOGY"
+                eyebrow="07 · IMPLEMENTATION METHODOLOGY"
                 title="Phased Engineering Execution"
                 subtitle="Systematic execution milestones detailing calibration, modeling, and real-time optimization."
               />
@@ -537,7 +537,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="08 // SYSTEM CAPABILITIES"
+                eyebrow="08 · SYSTEM CAPABILITIES"
                 title="Key Architectural Features"
                 subtitle="Engineered capabilities that provide real-time reliability, modularity, and operational accuracy."
               />
@@ -598,7 +598,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="09 // PROBLEM RESOLUTION"
+                eyebrow="09 · PROBLEM RESOLUTION"
                 title="Technical Challenges & Solutions"
                 subtitle="Practical engineering hurdles encountered during development and how they were systematically resolved."
               />
@@ -621,7 +621,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="10 // EMPIRICAL VALIDATION"
+                eyebrow="10 · EMPIRICAL VALIDATION"
                 title="Results & Verification Status"
                 subtitle="Honest benchmark measurements, execution characteristics, and prototype maturity status."
               />
@@ -644,7 +644,7 @@ export function ProjectCaseStudy({ data }) {
           <SectionWrapper spacing="md" surface="transparent">
             <Container size="xl">
               <SectionHeading
-                eyebrow="11 // EVOLUTION ROADMAP"
+                eyebrow="11 · EVOLUTION ROADMAP"
                 title="Planned Architectural Enhancements"
                 subtitle="Strategic upgrades and scaling horizons to extend the prototype toward broader production deployment."
               />
