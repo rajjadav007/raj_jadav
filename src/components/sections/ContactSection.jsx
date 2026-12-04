@@ -17,7 +17,8 @@ export function ContactSection() {
   const shouldReduceMotion = useReducedMotion()
   const githubLink = socialLinks.find((s) => s.name === 'GitHub')?.url || 'https://github.com/rajjadav007'
   const linkedinLink = socialLinks.find((s) => s.name === 'LinkedIn')?.url || 'https://www.linkedin.com/in/raj-jadav90/'
-  const emailHref = `mailto:${personalData.email}`
+  const xLink = socialLinks.find((s) => s.name === 'X')?.url || 'https://x.com/jadav85139'
+  const emailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalData.email)}`
 
   return (
     <SectionWrapper id="contact" spacing="xl">
@@ -86,6 +87,8 @@ export function ContactSection() {
                   <PrimaryButton
                     size="lg"
                     href={emailHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     icon={<Mail className="h-4 w-4" />}
                     iconPosition="left"
                     className="w-full text-center justify-center"
@@ -95,7 +98,7 @@ export function ContactSection() {
                   </PrimaryButton>
                 </motion.div>
 
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <motion.div
                     whileHover={shouldReduceMotion ? {} : { y: -2 }}
                     whileTap={shouldReduceMotion ? {} : { scale: 0.97 }}
@@ -131,6 +134,29 @@ export function ContactSection() {
                       aria-label="Visit Raj Jadav on LinkedIn"
                     >
                       LinkedIn
+                    </SecondaryButton>
+                  </motion.div>
+
+                  <motion.div
+                    whileHover={shouldReduceMotion ? {} : { y: -2 }}
+                    whileTap={shouldReduceMotion ? {} : { scale: 0.97 }}
+                  >
+                    <SecondaryButton
+                      size="md"
+                      variant="outline"
+                      href={xLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      icon={
+                        <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                      }
+                      iconPosition="left"
+                      className="w-full justify-center"
+                      aria-label="Visit Raj Jadav on X"
+                    >
+                      X
                     </SecondaryButton>
                   </motion.div>
                 </div>

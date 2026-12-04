@@ -15,9 +15,15 @@ export const socialLinks = [
     ariaLabel: "Raj Jadav's LinkedIn profile",
   },
   {
+    name: "X",
+    url: "https://x.com/jadav85139",
+    username: "jadav85139",
+    ariaLabel: "Raj Jadav's X profile",
+  },
+  {
     name: "Email",
-    url: "mailto:rajjadav0906@gmail.com",
+    url: "https://mail.google.com/mail/?view=cm&fs=1&to=rajjadav0906@gmail.com",
     username: "rajjadav0906@gmail.com",
-    ariaLabel: "Send an email to Raj Jadav",
+    ariaLabel: "Compose an email to Raj Jadav in Gmail",
   },
 ]

@@ -160,7 +160,7 @@ export function HeroSection() {
           {/* Highlights Ribbon */}
           <motion.div
             variants={childFadeUp}
-            className="w-full mt-8 pt-8 border-t border-border/80 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-mono"
+            className="w-full mt-8 pt-8 border-t border-border/80 grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono"
           >
             <motion.div
               whileHover={shouldReduceMotion ? {} : { y: -3, borderColor: 'var(--accent)' }}
@@ -171,18 +171,6 @@ export function HeroSection() {
               <div>
                 <span className="font-semibold text-foreground block uppercase">Core Domains</span>
                 <span className="text-muted-foreground text-[11px]">Computer Vision, NLP, Predictive Modeling</span>
-              </div>
-            </motion.div>
-
-            <motion.div
-              whileHover={shouldReduceMotion ? {} : { y: -3, borderColor: 'var(--accent)' }}
-              transition={{ duration: 0.2 }}
-              className="flex items-start gap-2.5 p-3 rounded-sm border border-border/60 bg-secondary/30 transition-colors"
-            >
-              <Sparkles className="h-4 w-4 text-accent flex-shrink-0 mt-0.5" />
-              <div>
-                <span className="font-semibold text-foreground block uppercase">Academic Track</span>
-                <span className="text-muted-foreground text-[11px]">MSc Data Science (REVA) · BCA (Atmiya)</span>
               </div>
             </motion.div>
 
