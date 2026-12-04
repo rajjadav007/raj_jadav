@@ -46,7 +46,7 @@ export function SectionHeading({
 
           <HeadingTag
             className={cn(
-              'font-black uppercase tracking-tight text-foreground leading-[1.08]',
+              'font-black uppercase tracking-normal [word-spacing:0.15em] text-foreground leading-[1.08]',
               titleSizeClasses[size] || titleSizeClasses.lg
             )}
           >

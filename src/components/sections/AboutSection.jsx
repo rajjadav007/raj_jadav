@@ -44,7 +44,7 @@ export function AboutSection() {
         >
           <SectionHeading
             eyebrow="01 · BACKGROUND"
-            title="ABOUT RAJ JADAV"
+            title="ABOUT  RAJ JADAV"
             subtitle="Engineering foundation, research focus, and core technical philosophy."
             className="mb-12"
           />
